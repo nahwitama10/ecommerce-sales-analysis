@@ -1,0 +1,5 @@
+delivery_bucket,reviewed_orders,avg_score,pct_low_reviews_1to3
+1-2 days,5517,4.55,5.2
+3-4 days,4292,4.31,12.7
+5-6 days,1253,3.85,31.7
+7+ days,361,3.36,54.3

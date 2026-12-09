@@ -1,0 +1,351 @@
+product_id,product_name,category,list_price,unit_cost
+P0001,Linen Sneakers,Fashion,403900,201800
+P0002,Batik Jacket,Fashion,198900,105300
+P0003,Hijab Shirt,Fashion,481900,248300
+P0004,Casual Kemeja,Fashion,342900,166400
+P0005,Casual Shirt,Fashion,95900,48400
+P0006,Linen Kemeja,Fashion,616900,318900
+P0007,Linen Pants,Fashion,392900,202800
+P0008,Hijab Dress,Fashion,413900,229500
+P0009,Hijab Shirt Lite,Fashion,102900,61300
+P0010,Cotton Scarf,Fashion,203900,109000
+P0011,Linen Pants v2,Fashion,172900,98200
+P0012,Slim Fit Sneakers,Fashion,556900,300000
+P0013,Denim Pants,Fashion,306900,144900
+P0014,Cotton Sneakers,Fashion,446900,252500
+P0015,Oversized Shirt,Fashion,200900,118800
+P0016,Linen Tunic,Fashion,127900,71300
+P0017,Denim Kemeja,Fashion,253900,141200
+P0018,Denim Scarf,Fashion,89900,45000
+P0019,Batik Shirt,Fashion,451900,233400
+P0020,Oversized Kemeja,Fashion,298900,144200
+P0021,Hijab Kemeja,Fashion,389900,195100
+P0022,Denim Tunic,Fashion,166900,90000
+P0023,Linen Sneakers Mini,Fashion,610900,291900
+P0024,Denim Scarf Lite,Fashion,518900,298300
+P0025,Slim Fit Pants,Fashion,406900,242800
+P0026,Cotton Sneakers Pro,Fashion,118900,69700
+P0027,Denim Pants Plus,Fashion,210900,103700
+P0028,Oversized Scarf,Fashion,86900,46100
+P0029,Batik Tunic,Fashion,108900,62700
+P0030,Cotton Dress,Fashion,332900,174700
+P0031,Oversized Sneakers,Fashion,379900,219300
+P0032,Oversized Shirt X,Fashion,606900,300800
+P0033,Linen Jacket,Fashion,156900,83600
+P0034,Hijab Jacket,Fashion,171900,93300
+P0035,Slim Fit Scarf,Fashion,212900,118100
+P0036,Slim Fit Tunic,Fashion,117900,59600
+P0037,Linen Dress,Fashion,103900,56700
+P0038,Batik Dress,Fashion,214900,126100
+P0039,Cotton Sneakers Max,Fashion,126900,73900
+P0040,Oversized Scarf Mini,Fashion,323900,147600
+P0041,Casual Tunic,Fashion,197900,91800
+P0042,Oversized Dress,Fashion,456900,226200
+P0043,Slim Fit Jacket,Fashion,345900,193700
+P0044,Oversized Sneakers Mini,Fashion,152900,69500
+P0045,Slim Fit Pants v2,Fashion,455900,220300
+P0046,Slim Fit Dress,Fashion,430900,212200
+P0047,Linen Sneakers Plus,Fashion,178900,95300
+P0048,Oversized Kemeja v2,Fashion,144900,81000
+P0049,Slim Fit Dress v2,Fashion,332900,194900
+P0050,Batik Jacket Pro,Fashion,105900,49200
+P0051,Batik Sneakers,Fashion,119900,63700
+P0052,Casual Pants,Fashion,79900,45500
+P0053,Hijab Kemeja Max,Fashion,414900,229900
+P0054,Slim Fit Shirt,Fashion,320900,164700
+P0055,Hijab Jacket Max,Fashion,348900,200100
+P0056,Oversized Shirt v2,Fashion,408900,192800
+P0057,Slim Fit Dress Plus,Fashion,207900,101100
+P0058,Batik Shirt Pro,Fashion,261900,128900
+P0059,Slim Fit Dress Pro,Fashion,105900,56700
+P0060,Linen Pants X,Fashion,100900,51000
+P0061,Matte Moisturizer,Beauty & Personal Care,299900,146400
+P0062,SPF50 Moisturizer,Beauty & Personal Care,48900,24200
+P0063,SPF50 Cleanser,Beauty & Personal Care,65900,32000
+P0064,SPF50 Moisturizer Pro,Beauty & Personal Care,231900,104900
+P0065,Hydrating Moisturizer,Beauty & Personal Care,389900,163700
+P0066,Herbal Sunscreen,Beauty & Personal Care,110900,53400
+P0067,Herbal Shampoo,Beauty & Personal Care,42900,22000
+P0068,Gentle Moisturizer,Beauty & Personal Care,29900,15400
+P0069,Herbal Moisturizer,Beauty & Personal Care,53900,23600
+P0070,Matte Cleanser,Beauty & Personal Care,40900,17500
+P0071,SPF50 Lipstick,Beauty & Personal Care,176900,94500
+P0072,Brightening Serum,Beauty & Personal Care,39900,21500
+P0073,Hydrating Toner,Beauty & Personal Care,111900,51600
+P0074,Herbal Lipstick,Beauty & Personal Care,184900,97600
+P0075,Matte Cleanser Lite,Beauty & Personal Care,136900,58400
+P0076,Matte Sunscreen,Beauty & Personal Care,48900,24600
+P0077,Herbal Sunscreen Pro,Beauty & Personal Care,248900,131500
+P0078,Matte Toner,Beauty & Personal Care,195900,80700
+P0079,Matte Lipstick,Beauty & Personal Care,208900,109700
+P0080,SPF50 Lipstick Max,Beauty & Personal Care,40900,20700
+P0081,Vitamin C Shampoo,Beauty & Personal Care,39900,21000
+P0082,SPF50 Shampoo,Beauty & Personal Care,345900,184300
+P0083,Vitamin C Toner,Beauty & Personal Care,83900,45900
+P0084,Vitamin C Sunscreen,Beauty & Personal Care,64900,35200
+P0085,Herbal Toner,Beauty & Personal Care,106900,56000
+P0086,Gentle Moisturizer Mini,Beauty & Personal Care,170900,92600
+P0087,SPF50 Lipstick Pro,Beauty & Personal Care,372900,172000
+P0088,Herbal Toner Pro,Beauty & Personal Care,61900,27700
+P0089,SPF50 Serum,Beauty & Personal Care,343900,168800
+P0090,Matte Lipstick Pro,Beauty & Personal Care,30900,15500
+P0091,Hydrating Lipstick,Beauty & Personal Care,127900,60700
+P0092,SPF50 Cleanser Mini,Beauty & Personal Care,157900,66100
+P0093,Gentle Shampoo,Beauty & Personal Care,37900,16000
+P0094,Hydrating Shampoo,Beauty & Personal Care,41900,22800
+P0095,SPF50 Cleanser Plus,Beauty & Personal Care,88900,46500
+P0096,SPF50 Moisturizer X,Beauty & Personal Care,383900,197500
+P0097,Hydrating Toner v2,Beauty & Personal Care,142900,73200
+P0098,Vitamin C Serum,Beauty & Personal Care,350900,162900
+P0099,Gentle Shampoo Lite,Beauty & Personal Care,248900,121400
+P0100,Vitamin C Sunscreen X,Beauty & Personal Care,100900,54700
+P0101,Herbal Moisturizer v2,Beauty & Personal Care,235900,116500
+P0102,Vitamin C Shampoo v2,Beauty & Personal Care,29900,14100
+P0103,Hydrating Lipstick Pro,Beauty & Personal Care,38900,20800
+P0104,SPF50 Serum Plus,Beauty & Personal Care,265900,113000
+P0105,Herbal Cleanser,Beauty & Personal Care,243900,132200
+P0106,Brightening Lipstick,Beauty & Personal Care,53900,22200
+P0107,Hydrating Toner Plus,Beauty & Personal Care,119900,64200
+P0108,SPF50 Toner,Beauty & Personal Care,146900,62200
+P0109,Herbal Cleanser Mini,Beauty & Personal Care,294900,122300
+P0110,Vitamin C Moisturizer,Beauty & Personal Care,144900,58400
+P0111,Foldable Storage Box,Home & Living,754900,440000
+P0112,Rattan Lamp,Home & Living,263900,180400
+P0113,Minimalist Storage Box,Home & Living,380900,209700
+P0114,Minimalist Lamp,Home & Living,1185900,673700
+P0115,Teak Dispenser,Home & Living,73900,48600
+P0116,Rattan Storage Box,Home & Living,72900,41900
+P0117,Ceramic Shelf,Home & Living,65900,45100
+P0118,Ceramic Lamp,Home & Living,464900,255800
+P0119,Foldable Shelf,Home & Living,204900,123000
+P0120,Ceramic Dispenser,Home & Living,692900,417500
+P0121,Non-stick Bedsheet,Home & Living,486900,334200
+P0122,Rattan Rug,Home & Living,152900,86500
+P0123,Teak Storage Box,Home & Living,1058900,736600
+P0124,LED Storage Box,Home & Living,665900,442100
+P0125,Rattan Shelf,Home & Living,123900,84100
+P0126,Teak Dispenser Mini,Home & Living,169900,99100
+P0127,Ceramic Cookware Set,Home & Living,143900,96500
+P0128,Non-stick Bedsheet X,Home & Living,83900,47300
+P0129,Teak Storage Box Mini,Home & Living,80900,48700
+P0130,LED Shelf,Home & Living,1205900,837600
+P0131,Teak Bedsheet,Home & Living,218900,153100
+P0132,Rattan Storage Box Max,Home & Living,181900,125900
+P0133,LED Bedsheet,Home & Living,594900,362400
+P0134,Minimalist Lamp v2,Home & Living,324900,188400
+P0135,Minimalist Dispenser,Home & Living,1205900,801000
+P0136,Teak Lamp,Home & Living,706900,404800
+P0137,Ceramic Storage Box,Home & Living,252900,174900
+P0138,Ceramic Rug,Home & Living,177900,103200
+P0139,Non-stick Cookware Set,Home & Living,1432900,803600
+P0140,Non-stick Dispenser,Home & Living,570900,333500
+P0141,Ceramic Shelf Max,Home & Living,1268900,755400
+P0142,Foldable Shelf v2,Home & Living,72900,41900
+P0143,Non-stick Storage Box,Home & Living,898900,623800
+P0144,Ceramic Dispenser Plus,Home & Living,432900,289900
+P0145,Ceramic Cookware Set Mini,Home & Living,73900,50300
+P0146,Rattan Shelf Lite,Home & Living,366900,229100
+P0147,Minimalist Storage Box Max,Home & Living,511900,301100
+P0148,Rattan Storage Box X,Home & Living,50900,30800
+P0149,Non-stick Storage Box Max,Home & Living,231900,132700
+P0150,Teak Rug,Home & Living,824900,558200
+P0151,Ceramic Bedsheet,Home & Living,134900,79600
+P0152,Teak Bedsheet Mini,Home & Living,234900,157600
+P0153,Non-stick Bedsheet Max,Home & Living,222900,147000
+P0154,LED Bedsheet Pro,Home & Living,137900,81800
+P0155,Foldable Bedsheet,Home & Living,1134900,627600
+P0156,Low Sugar Cooking Oil,Groceries,174900,154900
+P0157,Low Sugar Sambal,Groceries,51900,42900
+P0158,Family Pack Rice 5kg,Groceries,54900,49200
+P0159,Low Sugar Cooking Oil Pro,Groceries,122900,108300
+P0160,Spicy Snack Box,Groceries,29900,26200
+P0161,Premium Coffee,Groceries,136900,117800
+P0162,Spicy Tea,Groceries,50900,43400
+P0163,Family Pack Sambal,Groceries,16900,14500
+P0164,Original Sambal,Groceries,14900,13300
+P0165,Low Sugar Cooking Oil Max,Groceries,138900,122300
+P0166,Low Sugar Coffee,Groceries,13900,11600
+P0167,Low Sugar Rice 5kg,Groceries,26900,22800
+P0168,Instant Tea,Groceries,31900,27100
+P0169,Family Pack Snack Box,Groceries,19900,16800
+P0170,Family Pack Cooking Oil,Groceries,29900,25100
+P0171,Instant Coffee,Groceries,103900,93000
+P0172,Premium Noodles,Groceries,12900,11200
+P0173,Premium Sambal,Groceries,132900,113900
+P0174,Family Pack Snack Box Mini,Groceries,144900,126500
+P0175,Low Sugar Snack Box,Groceries,34900,29100
+P0176,Low Sugar Sambal Max,Groceries,18900,16300
+P0177,Low Sugar Rice 5kg Max,Groceries,68900,57800
+P0178,Premium Tea,Groceries,16900,14100
+P0179,Original Coffee,Groceries,34900,30000
+P0180,Organic Sambal,Groceries,194900,161200
+P0181,Spicy Tea Lite,Groceries,216900,185000
+P0182,Low Sugar Sambal Pro,Groceries,112900,93900
+P0183,Organic Coffee,Groceries,29900,26100
+P0184,Premium Noodles v2,Groceries,88900,76500
+P0185,Premium Noodles Plus,Groceries,92900,79700
+P0186,Original Cooking Oil,Groceries,36900,32900
+P0187,Family Pack Coffee,Groceries,76900,66800
+P0188,Low Sugar Tea,Groceries,11900,9800
+P0189,Family Pack Noodles,Groceries,21900,18600
+P0190,Family Pack Noodles Plus,Groceries,54900,48600
+P0191,Low Sugar Rice 5kg Plus,Groceries,18900,16500
+P0192,Original Rice 5kg,Groceries,18900,16700
+P0193,Low Sugar Sambal Plus,Groceries,136900,122900
+P0194,Low Sugar Sambal Lite,Groceries,212900,175800
+P0195,Original Sambal Plus,Groceries,59900,51800
+P0196,Family Pack Noodles X,Groceries,137900,120700
+P0197,Low Sugar Cooking Oil X,Groceries,213900,182300
+P0198,Organic Rice 5kg,Groceries,17900,16100
+P0199,Instant Tea Mini,Groceries,43900,38500
+P0200,Instant Tea Pro,Groceries,37900,32000
+P0201,Low Sugar Noodles,Groceries,14900,12700
+P0202,Original Cooking Oil Mini,Groceries,107900,88600
+P0203,Instant Coffee Lite,Groceries,41900,35600
+P0204,Spicy Snack Box v2,Groceries,46900,40400
+P0205,Organic Cooking Oil,Groceries,18900,15900
+P0206,Pro Laptop,Electronics,598900,516200
+P0207,Portable Smartwatch,Electronics,2011900,1650600
+P0208,Ultra Speaker,Electronics,2686900,2273200
+P0209,Lite Smartphone,Electronics,4978900,4156500
+P0210,Max Power Bank,Electronics,516900,427900
+P0211,Pro Power Bank,Electronics,740900,620100
+P0212,Smart Laptop,Electronics,308900,273400
+P0213,Portable Smartphone,Electronics,1269900,1085800
+P0214,Ultra Monitor,Electronics,4959900,4423500
+P0215,Pro Smartwatch,Electronics,1905900,1615800
+P0216,Pro Earbuds,Electronics,1355900,1116700
+P0217,Max Earbuds,Electronics,704900,605500
+P0218,Pro Laptop Lite,Electronics,3804900,3292600
+P0219,Compact Earbuds,Electronics,987900,886300
+P0220,Ultra Earbuds,Electronics,306900,252600
+P0221,Portable Monitor,Electronics,645900,576000
+P0222,Smart Smartphone,Electronics,246900,221400
+P0223,Pro Power Bank Lite,Electronics,381900,336200
+P0224,Portable Monitor Pro,Electronics,210900,188700
+P0225,Smart Earbuds,Electronics,857900,740900
+P0226,Ultra Speaker Mini,Electronics,1538900,1321500
+P0227,Portable Power Bank,Electronics,601900,526700
+P0228,Ultra Laptop,Electronics,771900,691600
+P0229,Compact Laptop,Electronics,4382900,3905500
+P0230,Compact Smartwatch,Electronics,2246900,1953100
+P0231,Ultra Smartphone,Electronics,1137900,1018600
+P0232,Max Power Bank Mini,Electronics,497900,420300
+P0233,Max Monitor,Electronics,3586900,3168800
+P0234,Max Laptop,Electronics,424900,372100
+P0235,Pro Smartwatch Pro,Electronics,567900,493200
+P0236,Compact Smartphone,Electronics,3728900,3231700
+P0237,Lite Power Bank,Electronics,1096900,987100
+P0238,Compact Earbuds X,Electronics,2177900,1940600
+P0239,Lite Smartphone Mini,Electronics,1335900,1110100
+P0240,Lite Monitor,Electronics,1635900,1472100
+P0241,Lite Speaker,Electronics,521900,448500
+P0242,Pro Laptop Plus,Electronics,432900,372700
+P0243,Compact Smartwatch Max,Electronics,562900,491600
+P0244,Pro Monitor,Electronics,327900,283800
+P0245,Ultra Monitor Pro,Electronics,3333900,2792300
+P0246,Compact Monitor,Electronics,495900,412900
+P0247,Lite Speaker Pro,Electronics,1215900,1069000
+P0248,Lite Earbuds,Electronics,2555900,2234400
+P0249,Max Smartphone,Electronics,2489900,2192600
+P0250,Portable Smartphone Plus,Electronics,817900,704700
+P0251,Travel Formula,Mother & Baby,60900,45600
+P0252,Ergonomic Stroller,Mother & Baby,329900,221200
+P0253,Ergonomic Baby Bottle,Mother & Baby,65900,46000
+P0254,Organic Baby Wipes,Mother & Baby,185900,131800
+P0255,Ergonomic Baby Wipes,Mother & Baby,828900,613900
+P0256,Organic Stroller,Mother & Baby,38900,25700
+P0257,Soft Baby Wipes,Mother & Baby,40900,29100
+P0258,Ergonomic Formula,Mother & Baby,831900,567100
+P0259,Ergonomic Stroller Plus,Mother & Baby,235900,173400
+P0260,BPA-Free Stroller,Mother & Baby,57900,37900
+P0261,Organic Stroller Max,Mother & Baby,618900,453100
+P0262,Hypoallergenic Diapers,Mother & Baby,587900,429200
+P0263,BPA-Free Diapers,Mother & Baby,203900,135400
+P0264,BPA-Free Carrier,Mother & Baby,264900,174500
+P0265,Soft Stroller,Mother & Baby,90900,66200
+P0266,Soft Formula,Mother & Baby,45900,32300
+P0267,Hypoallergenic Baby Bottle,Mother & Baby,243900,165000
+P0268,BPA-Free Diapers Mini,Mother & Baby,96900,64200
+P0269,Hypoallergenic Baby Wipes,Mother & Baby,300900,214300
+P0270,Travel Stroller,Mother & Baby,512900,358200
+P0271,BPA-Free Stroller Lite,Mother & Baby,40900,27600
+P0272,Travel Baby Bottle,Mother & Baby,244900,165800
+P0273,Organic Baby Wipes Plus,Mother & Baby,79900,53700
+P0274,Organic Stroller Lite,Mother & Baby,575900,399100
+P0275,Soft Diapers,Mother & Baby,84900,62800
+P0276,Soft Stroller Plus,Mother & Baby,255900,168800
+P0277,Travel Baby Bottle X,Mother & Baby,214900,142600
+P0278,Hypoallergenic Stroller,Mother & Baby,131900,88400
+P0279,Travel Diapers,Mother & Baby,314900,233000
+P0280,BPA-Free Baby Bottle,Mother & Baby,364900,266200
+P0281,Soft Baby Bottle,Mother & Baby,223900,151300
+P0282,BPA-Free Carrier Max,Mother & Baby,403900,302000
+P0283,Travel Carrier,Mother & Baby,807900,526800
+P0284,Travel Diapers v2,Mother & Baby,141900,101100
+P0285,Ergonomic Formula Max,Mother & Baby,189900,128800
+P0286,Yoga Bicycle Helmet,Sports & Outdoors,123900,88300
+P0287,Waterproof Backpack,Sports & Outdoors,151900,108300
+P0288,Pro Tent,Sports & Outdoors,253900,184300
+P0289,Waterproof Running Shoes,Sports & Outdoors,549900,334900
+P0290,Trail Backpack,Sports & Outdoors,133900,82600
+P0291,Adjustable Running Shoes,Sports & Outdoors,1363900,863900
+P0292,Trail Backpack Pro,Sports & Outdoors,669900,450400
+P0293,Trail Mat,Sports & Outdoors,531900,359800
+P0294,Lightweight Tent,Sports & Outdoors,164900,110600
+P0295,Adjustable Dumbbell Set,Sports & Outdoors,216900,145200
+P0296,Lightweight Backpack,Sports & Outdoors,162900,111600
+P0297,Trail Running Shoes,Sports & Outdoors,1389900,1015000
+P0298,Adjustable Tent,Sports & Outdoors,605900,443000
+P0299,Lightweight Mat,Sports & Outdoors,967900,587700
+P0300,Yoga Running Shoes,Sports & Outdoors,247900,168000
+P0301,Waterproof Dumbbell Set,Sports & Outdoors,312900,189900
+P0302,Trail Running Shoes Mini,Sports & Outdoors,346900,251700
+P0303,Pro Bicycle Helmet,Sports & Outdoors,1044900,696800
+P0304,Adjustable Dumbbell Set Max,Sports & Outdoors,1085900,780600
+P0305,Pro Tent X,Sports & Outdoors,187900,133800
+P0306,Lightweight Dumbbell Set,Sports & Outdoors,1834900,1367900
+P0307,Trail Bicycle Helmet,Sports & Outdoors,143900,105400
+P0308,Waterproof Mat,Sports & Outdoors,1593900,976200
+P0309,Adjustable Backpack,Sports & Outdoors,134900,94700
+P0310,Adjustable Running Shoes Mini,Sports & Outdoors,224900,148200
+P0311,Adjustable Tent Mini,Sports & Outdoors,1366900,929800
+P0312,Waterproof Backpack Lite,Sports & Outdoors,172900,119300
+P0313,Pro Bicycle Helmet v2,Sports & Outdoors,356900,239200
+P0314,Yoga Backpack,Sports & Outdoors,398900,288000
+P0315,Pro Tent Mini,Sports & Outdoors,211900,127500
+P0316,Lightweight Tent Pro,Sports & Outdoors,895900,562000
+P0317,Trail Mat v2,Sports & Outdoors,1386900,885900
+P0318,Waterproof Backpack Pro,Sports & Outdoors,1490900,1013300
+P0319,Adjustable Mat,Sports & Outdoors,283900,206400
+P0320,Lightweight Dumbbell Set v2,Sports & Outdoors,513900,314500
+P0321,Illustrated Board Game,Books & Hobbies,71900,48900
+P0322,Bestseller Puzzle,Books & Hobbies,181900,117500
+P0323,Collector Puzzle,Books & Hobbies,78900,49700
+P0324,Classic Comic,Books & Hobbies,117900,71300
+P0325,Collector Paint Set,Books & Hobbies,173900,111100
+P0326,Collector Comic,Books & Hobbies,102900,69400
+P0327,Illustrated Comic,Books & Hobbies,277900,177100
+P0328,Beginner Paint Set,Books & Hobbies,81900,54700
+P0329,Beginner Puzzle,Books & Hobbies,144900,87300
+P0330,Illustrated Comic X,Books & Hobbies,67900,44800
+P0331,Classic Comic v2,Books & Hobbies,79900,50500
+P0332,Collector Comic Max,Books & Hobbies,86900,60600
+P0333,Bestseller Novel,Books & Hobbies,39900,26300
+P0334,Beginner Puzzle Pro,Books & Hobbies,35900,22000
+P0335,Bestseller Planner,Books & Hobbies,152900,97700
+P0336,Illustrated Novel,Books & Hobbies,147900,97000
+P0337,Classic Board Game,Books & Hobbies,150900,91500
+P0338,Collector Novel,Books & Hobbies,29900,18400
+P0339,Bestseller Puzzle Mini,Books & Hobbies,64900,43300
+P0340,DIY Comic,Books & Hobbies,46900,30300
+P0341,Illustrated Planner,Books & Hobbies,200900,130800
+P0342,Bestseller Novel Max,Books & Hobbies,246900,157200
+P0343,Beginner Paint Set v2,Books & Hobbies,53900,35900
+P0344,DIY Comic v2,Books & Hobbies,152900,103300
+P0345,Collector Novel v2,Books & Hobbies,39900,24300
+P0346,Bestseller Paint Set,Books & Hobbies,57900,35200
+P0347,Classic Comic Lite,Books & Hobbies,40900,25200
+P0348,Beginner Planner,Books & Hobbies,58900,35500
+P0349,Illustrated Paint Set,Books & Hobbies,155900,97500
+P0350,Beginner Novel,Books & Hobbies,279900,174500

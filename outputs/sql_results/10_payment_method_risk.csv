@@ -1,0 +1,6 @@
+payment_method,orders,share_pct,cancel_rate_pct
+COD,4706,20.6,16.3
+PayLater,3355,14.7,7.6
+Bank Transfer,4341,19.0,4.5
+E-Wallet,8041,35.1,4.4
+Credit Card,2449,10.7,3.8
